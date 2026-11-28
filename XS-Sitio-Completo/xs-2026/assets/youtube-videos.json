@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "v-wNb6TsRjw",
+      "title": "November 28, 2026",
+      "published": "2026-11-28T13:37:25+00:00"
+    },
+    {
       "id": "2KHJKNu8syE",
       "title": "Los trucos que te hacen gastar más.",
       "published": "2026-11-27T13:16:33+00:00"
@@ -69,13 +74,8 @@
       "id": "cUYDSRcYpfM",
       "title": "¿Pago más bajo, deuda más cara?",
       "published": "2026-10-07T13:25:46+00:00"
-    },
-    {
-      "id": "0H0oYLdDc-s",
-      "title": "¿Sabes qué es \"snake oil salesman\"?",
-      "published": "2026-10-06T12:35:08+00:00"
     }
   ],
   "source": "youtube",
-  "fetchedAt": "2026-11-27T19:30:29.945662+00:00"
+  "fetchedAt": "2026-11-28T20:12:02.305613+00:00"
 }
