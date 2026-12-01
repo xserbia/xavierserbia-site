@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "PBS5Lvsbe30",
+      "title": "Imagina que lo generes en tu vida",
+      "published": "2026-12-01T13:31:42+00:00"
+    },
+    {
       "id": "v-wNb6TsRjw",
       "title": "November 28, 2026",
       "published": "2026-11-28T13:37:25+00:00"
@@ -69,13 +74,8 @@
       "id": "1jajZWK82YA",
       "title": "¿INVERTIR EN ORO: OPORTUNIDAD O RIESGO DE PERDIDA?",
       "published": "2026-10-14T13:03:26+00:00"
-    },
-    {
-      "id": "cUYDSRcYpfM",
-      "title": "¿Pago más bajo, deuda más cara?",
-      "published": "2026-10-07T13:25:46+00:00"
     }
   ],
   "source": "youtube",
-  "fetchedAt": "2026-11-28T20:12:02.305613+00:00"
+  "fetchedAt": "2026-12-01T21:18:21.441280+00:00"
 }
