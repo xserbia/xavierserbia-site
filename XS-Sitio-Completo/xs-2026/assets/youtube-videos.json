@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "vaF5ONusNk4",
+      "title": "¿Cobrar el Seguro Social a los 62, 67 o 70 años?",
+      "published": "2026-12-02T13:58:37+00:00"
+    },
+    {
       "id": "PBS5Lvsbe30",
       "title": "Imagina que lo generes en tu vida",
       "published": "2026-12-01T13:31:42+00:00"
@@ -69,13 +74,8 @@
       "id": "Prhi62h2IzU",
       "title": "💰 EL DINERO Y TUS DECISIONES 📅 17 de diciembre Detalles:  https://www.xavierserbia.com",
       "published": "2026-10-21T14:40:01+00:00"
-    },
-    {
-      "id": "1jajZWK82YA",
-      "title": "¿INVERTIR EN ORO: OPORTUNIDAD O RIESGO DE PERDIDA?",
-      "published": "2026-10-14T13:03:26+00:00"
     }
   ],
   "source": "youtube",
-  "fetchedAt": "2026-12-01T21:18:21.441280+00:00"
+  "fetchedAt": "2026-12-02T17:30:03.155137+00:00"
 }
