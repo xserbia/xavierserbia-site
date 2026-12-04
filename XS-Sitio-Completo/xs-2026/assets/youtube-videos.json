@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "4rWmVAPHSXg",
+      "title": "El mundo está cambiando las reglas del juego",
+      "published": "2026-12-04T19:30:13+00:00"
+    },
+    {
       "id": "vvPuD-q_3jI",
       "title": "¿Quién tiene prioridad?",
       "published": "2026-12-03T16:00:42+00:00"
@@ -69,13 +74,8 @@
       "id": "2mAC8TUMkxc",
       "title": "Puedes invertir con solo $5, pero ¿deberías hacerlo?",
       "published": "2026-10-28T12:57:05+00:00"
-    },
-    {
-      "id": "MMZpQRqgxcg",
-      "title": "QUÉ AUTO PUEDO COSTEAR",
-      "published": "2026-10-21T14:47:39+00:00"
     }
   ],
   "source": "youtube",
-  "fetchedAt": "2026-12-03T19:33:45.809105+00:00"
+  "fetchedAt": "2026-12-04T19:44:36.800920+00:00"
 }
