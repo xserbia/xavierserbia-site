@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "0w3sRKu9640",
+      "title": "December 7, 2026",
+      "published": "2026-12-07T18:31:17+00:00"
+    },
+    {
       "id": "4rWmVAPHSXg",
       "title": "El mundo está cambiando las reglas del juego",
       "published": "2026-12-04T19:30:13+00:00"
@@ -69,13 +74,8 @@
       "id": "PNX-9v5JNbg",
       "title": "Aumentó el nivel de deuda personal",
       "published": "2026-11-11T17:36:09+00:00"
-    },
-    {
-      "id": "2mAC8TUMkxc",
-      "title": "Puedes invertir con solo $5, pero ¿deberías hacerlo?",
-      "published": "2026-10-28T12:57:05+00:00"
     }
   ],
   "source": "youtube",
-  "fetchedAt": "2026-12-04T19:44:36.800920+00:00"
+  "fetchedAt": "2026-12-08T03:34:55.442935+00:00"
 }
